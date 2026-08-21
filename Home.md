@@ -48,10 +48,11 @@ When all your panelists have answered the quiz, you can move on to the next phas
 <img style="max-width: 100%; height: auto;" alt="Capture d’écran du 2026-08-21 11-02-05" src="https://github.com/user-attachments/assets/a43a6d81-c9c5-48ea-8abb-987e28a6c958" />
 
 # Generation for students phase
-<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/d875de43-af8a-4d54-bc0d-b43f4acf3ef5" />
+<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/f839b4ab-c075-4034-87d4-c12b8f29dd5a" />
 
 ## Generate the quiz for students
-<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/af2d5fb1-4ac0-4c34-a8a1-cf3921a7959e" />
+<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/c53664f9-c207-4a8b-b146-7ffe700b084a" />
+
 
 This page allows you to generate the quiz for the students of the course. You can select the panelists of whom you want to compile the answers, the questions to include and some options like the name of the quiz and to include or not the biographies of the panelists in the introduction of the quiz.
 
@@ -67,7 +68,7 @@ When you have finished filling the options, click Generate. Moodle will generate
 Please note that Moodle will not automatically display the quiz for your students. In addition, the quiz generated for the students becomes completely independent. You will be able to import it from one course to another and modify it at your convenience.
 
 # Installation and configuration
-<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/cc160501-1fda-4f93-b505-2aacb95603fa" />
+<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/9c44ec63-288b-4c05-8e06-241f6b86d0c6" />
 
 The plugin offers the following configurations :
 
