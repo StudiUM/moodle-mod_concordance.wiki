@@ -6,7 +6,8 @@ For each question to which the participant answers, an automated feedback appear
 The configuration wizard will guide you through each of the steps that make up the activity of managing a learning by concordance activity.
 
 # Setup phase
-<img width="1798" height="480" alt="Capture d’écran du 2026-08-21 10-48-55" src="https://github.com/user-attachments/assets/cd1ea12a-77b8-4df5-9205-ced2f20b04bb" />
+<img width="1812" height="581" alt="image" src="https://github.com/user-attachments/assets/c1cc3e86-2709-442f-b84f-f320b45c8f09" />
+
 
 The setup phase allows you to plan your learning by concordance activity. You can:
 
@@ -49,7 +50,7 @@ When all your panelists have answered the quiz, you can move on to the next phas
 # Generation for students phase
 <img width="1815" height="518" alt="image" src="https://github.com/user-attachments/assets/d875de43-af8a-4d54-bc0d-b43f4acf3ef5" />
 
-Generate the quiz for students
+## Generate the quiz for students
 <img width="1233" height="772" alt="image" src="https://github.com/user-attachments/assets/af2d5fb1-4ac0-4c34-a8a1-cf3921a7959e" />
 
 This page allows you to generate the quiz for the students of the course. You can select the panelists of whom you want to compile the answers, the questions to include and some options like the name of the quiz and to include or not the biographies of the panelists in the introduction of the quiz.
