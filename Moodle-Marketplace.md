@@ -1,0 +1,1 @@
+[Learning by concordance management](https://marketplace.moodle.com/plugins/2208)
