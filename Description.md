@@ -6,7 +6,7 @@ For each question to which the participant answers, an automated feedback appear
 The configuration wizard will guide you through each of the steps that make up the activity of managing a learning by concordance activity.
 
 # Setup phase
-<img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/c1cc3e86-2709-442f-b84f-f320b45c8f09" />
+<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/c1cc3e86-2709-442f-b84f-f320b45c8f09" />
 
 
 The setup phase allows you to plan your learning by concordance activity. You can:
@@ -34,9 +34,9 @@ In this page, you can add, edit or delete the panelists who will be invited to a
 
 
 # Contact panelists
-<img width="1514" height="400" alt="Capture d’écran du 2026-08-21 10-53-08" src="https://github.com/user-attachments/assets/42539713-681e-4a51-8064-5622f0d34201" />
+<img style="max-width: 100%; height: auto;" alt="Capture d’écran du 2026-08-21 10-53-08" src="https://github.com/user-attachments/assets/42539713-681e-4a51-8064-5622f0d34201" />
 
-<img width="1052" height="400" alt="Capture d’écran du 2026-08-21 10-51-52" src="https://github.com/user-attachments/assets/1121bf1b-c690-444f-80a5-1a76392e6099" />
+<img style="max-width: 100%; height: auto;" alt="Capture d’écran du 2026-08-21 10-51-52" src="https://github.com/user-attachments/assets/1121bf1b-c690-444f-80a5-1a76392e6099" />
 
 This page allows you to contact the panelists and send them a link to invite them to answer your quiz.
 
@@ -45,13 +45,13 @@ When you have sent the invitation to your panelists, you will be able to view th
 When all your panelists have answered the quiz, you can move on to the next phase.
 
 # Answers by panelists phase
-<img width="782" height="366" alt="Capture d’écran du 2026-08-21 11-02-05" src="https://github.com/user-attachments/assets/a43a6d81-c9c5-48ea-8abb-987e28a6c958" />
+<img style="max-width: 100%; height: auto;" alt="Capture d’écran du 2026-08-21 11-02-05" src="https://github.com/user-attachments/assets/a43a6d81-c9c5-48ea-8abb-987e28a6c958" />
 
 # Generation for students phase
-<img width="1815" height="400" alt="image" src="https://github.com/user-attachments/assets/d875de43-af8a-4d54-bc0d-b43f4acf3ef5" />
+<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/d875de43-af8a-4d54-bc0d-b43f4acf3ef5" />
 
 ## Generate the quiz for students
-<img width="1233" height="772" alt="image" src="https://github.com/user-attachments/assets/af2d5fb1-4ac0-4c34-a8a1-cf3921a7959e" />
+<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/af2d5fb1-4ac0-4c34-a8a1-cf3921a7959e" />
 
 This page allows you to generate the quiz for the students of the course. You can select the panelists of whom you want to compile the answers, the questions to include and some options like the name of the quiz and to include or not the biographies of the panelists in the introduction of the quiz.
 
@@ -67,7 +67,7 @@ When you have finished filling the options, click Generate. Moodle will generate
 Please note that Moodle will not automatically display the quiz for your students. In addition, the quiz generated for the students becomes completely independent. You will be able to import it from one course to another and modify it at your convenience.
 
 # Installation and configuration
-<img width="1350" height="572" alt="image" src="https://github.com/user-attachments/assets/cc160501-1fda-4f93-b505-2aacb95603fa" />
+<img style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/cc160501-1fda-4f93-b505-2aacb95603fa" />
 
 The plugin offers the following configurations :
 
